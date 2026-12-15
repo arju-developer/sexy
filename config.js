@@ -7,15 +7,15 @@ global.autoReadAll = false
 global.antitags = true
 
 
-global.Owner = ['917720983954']
-global.OwnerNumber = ['917720983954']
-global.ownertag = ['917720983954']
-global.BotName = "Mai Sakurajima"
-global.packname = "Mai bot"
-global.author = "By Mai senpai"
-global.OwnerName = "Atharv"
-global.BotSourceCode = "https://geeksarchon.com"
-global.SupportGroupLink = "https://geeksarchon.com"
+global.Owner = ['919131652091']
+global.OwnerNumber = ['919131652091']
+global.ownertag = ['919131652091']
+global.BotName = "Baby"
+global.packname = "BABY"
+global.author = "Aman"
+global.OwnerName = "Arju Das"
+global.BotSourceCode = "https://www.instagram.com/arju_sonwani"
+global.SupportGroupLink = "https://www.instagram.com/arju_sonwani"
 global.sessionName = "session"
 
 // Prefix //
@@ -23,11 +23,11 @@ global.sessionName = "session"
 global.prefa = ['-'] 
 
 
-global.location = "Maharashtra, India"
+global.location = "Chhattishgarh, India"
 global.reactmoji = "❤️"
 global.themeemoji = "💖"
 global.vidmenu = { url: 'https://media.tenor.com/PGQKCAVKUTkAAAAC/mai-sakurajima-bunny-girl-senpai.gif' }
-global.websitex = "https://geeksarchon.com"
+global.websitex = "https://www.instagram.com/arju_sonwani"
 global.lolhuman = "KaysaS"
 
 
